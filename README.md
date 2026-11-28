@@ -14,12 +14,14 @@ mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ## Status
 
-The 5 posts this entry will quote are listed in `POOL-PLAN.md` with the exact
-text for each. The posts on X have not been made yet: `POSTS.json` still holds
-placeholders. Once the posts are up from @ahmad_hidayat27, replace each
-placeholder with the post's real address
-(`https://x.com/ahmad_hidayat27/status/<id>`), then bundle and submit before
-the deadline (2026-11-28T07:30:00Z / 28 Nov 2026 15:30 WITA).
+The 5 pool posts this entry answers are listed in `POOL-PLAN.md` with the
+exact text used for each. All 5 quote-posts are now live from
+@ahmad_hidayat27, and `POSTS.json` names their real addresses
+(`https://x.com/ahmad_hidayat27/status/<id>`), one per pool post, each
+carrying the play code `makefun-loom-nest-pocket`. The entry is bundled and
+submitted before the deadline (2026-11-28T07:30:00Z / 28 Nov 2026 15:30
+WITA); the posts and the account stay public until the results are out
+(around 13 Dec 2026).
 
 ---
 
